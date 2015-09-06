@@ -4,7 +4,6 @@ Qt5 is now the default for building Qt as part of Mapper superbuilds, including 
 
 For build Qt5 on Linux (X11), please pay attention to the xcb build-time dependencies: http://qt.gitorious.org/qt/qtbase/blobs/HEAD/src/plugins/platforms/xcb/README 
 
-[TOC]
 
 ## Qt5 Releases
 

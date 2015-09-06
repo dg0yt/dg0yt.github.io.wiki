@@ -1,4 +1,3 @@
-[TOC]
 
 ## Building Mapper on Mac OS X
 

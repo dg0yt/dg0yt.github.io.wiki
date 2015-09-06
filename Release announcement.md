@@ -1,4 +1,3 @@
-[TOC]
 
 # Places to post short release announcements
 

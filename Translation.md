@@ -1,6 +1,5 @@
 OpenOrienteering Mapper supports localization. This page gives an overview and hints to both translators and programmers. 
 
-[TOC]
 
 ## Present state
 
