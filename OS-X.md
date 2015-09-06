@@ -1,5 +1,5 @@
 
-## Building Mapper on Mac OS X
+## Building Mapper on OS X
 
 Verified 2013-02-28. 
 
