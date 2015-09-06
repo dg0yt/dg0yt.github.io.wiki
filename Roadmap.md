@@ -1,4 +1,4 @@
-**Warning**: this is partly out of date. For more current information, have a look at the [ticket system](https://sourceforge.net/p/oorienteering/tickets/). 
+**Warning**: this is partly out of date. For more current information, have a look at the [issues](https://github.com/OpenOrienteering/mapper/issues). 
 
 **Milestone 1**:  
 Make basic map drawing possible using Mapper on the desktop 
