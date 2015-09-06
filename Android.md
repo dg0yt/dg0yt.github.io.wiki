@@ -1,4 +1,6 @@
-On this page information regarding Mapper for Android will be collected. It will both take on Android specifically but also mobile devices more in general 
+On this page information regarding Mapper for Android will be collected. It will both take on Android specifically but also mobile devices more in general.
+
+**This page needs to be reviewed. QML is _not used_ for the current Android port.**
 
 [TOC]
 
