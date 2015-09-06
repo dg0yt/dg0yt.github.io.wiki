@@ -10,8 +10,8 @@ This is a wiki for the development of OpenOrienteering Mapper.
   * [[Translation]]
   * [[Qt5]] 
   * [[OS X]] 
-  * [[Android]] 
-  * [[C++XX]] 
+  * [[Android QML port (Abandoned)]] 
+  * [[C++11]] 
   * [[Release testing]] 
   * [[Release process]] 
 
